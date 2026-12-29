@@ -1,0 +1,10 @@
+name: ara6060
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Urban Trees & Green Curator — collection of seeds and seedlings for the sidewalk (ARA 6060, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6060:
+    main: src/main.cr
