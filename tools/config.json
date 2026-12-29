@@ -1,0 +1,33 @@
+{
+ "n": 6060,
+ "name": "Urban Trees & Green Curator",
+ "function": "Collection of seeds and seedlings for the sidewalk",
+ "palette": "#fdba74",
+ "layout": "rows",
+ "port": 60600,
+ "defaults": [
+  80.0,
+  20.0,
+  5.0,
+  8.0
+ ],
+ "result": [
+  60,
+  7.5,
+  60.0,
+  25.0
+ ],
+ "inputs": [
+  "Seed packets to collect",
+  "Already collected",
+  "Packets per week",
+  "Weeks of collecting"
+ ],
+ "outputs": [
+  "Packets still to collect",
+  "Needed per week",
+  "Projected collected",
+  "Collection progress (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 104 V58 M60 58 q-24 2-28-22 q24-2 28 22z M60 48 q24 2 28-22 q-24-2-28 22z\" fill=\"none\" stroke=\"#fdba74\" stroke-width=\"6\" stroke-linejoin=\"round\"/><ellipse cx=\"42\" cy=\"92\" rx=\"9\" ry=\"12\" fill=\"none\" stroke=\"#fdba74\" stroke-width=\"5\"/><ellipse cx=\"78\" cy=\"92\" rx=\"9\" ry=\"12\" fill=\"none\" stroke=\"#fdba74\" stroke-width=\"5\"/></svg>"
+}
